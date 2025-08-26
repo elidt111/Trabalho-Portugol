@@ -1,0 +1,50 @@
+
+
+:root {
+  --teste: #e9f3ff;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  text-align: center;
+  font-family: 'Dune Rise', sans-serif;
+  background: url("z_flabck.png") no-repeat center center fixed;
+  background-size: cover;
+  position: relative;
+}
+
+h1 {
+  font-family: 'Dune Rise', sans-serif;
+  font-size: 40px;
+  color: white;
+  text-shadow: 2px 2px 10px black;
+}
+
+.container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 300px;
+  margin-top: 40px;
+}
+
+.principal {
+  width: 500px;
+  max-width: 80%;
+  border: 3px solid #333;
+  border-radius: 10px;
+}
+
+.lateral {
+  width: 120px;
+  height: auto;
+}
+
+.esquerda {
+  order: -1;
+}
+
+.direita {
+  order: 1;
+}
